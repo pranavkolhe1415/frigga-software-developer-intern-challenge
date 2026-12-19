@@ -1,0 +1,15 @@
+# Keep the separate Student Portal repository outside this repository
+/Student_Portal/
+/Student_Portal_Backup/
+
+# Node dependencies and build output
+node_modules/
+dist/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
