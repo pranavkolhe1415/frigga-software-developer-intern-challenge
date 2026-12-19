@@ -57,9 +57,13 @@ Verified screenshots are published in **`Student_Portal`** on branch `feature/st
 
 ---
 
-## 6. Code0 AI-Assisted Development Summary
+## 6. Technical Engineering Evidence
 
-**Code0** was used in read-only mode during early discovery, prioritization, PRD/UX scoping, schema/privacy feasibility review, and status-rule planning (`Student_Portal/docs/CODE0_DEVELOPMENT_LOG.md`). All application code, unit tests, defect fixes, build/API/browser checks, and documentation verification were independently authored and executed by the developer.
+The development process is documented across three distinct stages (without rewriting earlier planning specs):
+
+1. **Code0-Assisted Codebase Exploration (Read-Only Baseline):** [`01-Product-Discovery/Student-Portal-Product-Discovery.md`](01-Product-Discovery/Student-Portal-Product-Discovery.md) — Maps the existing MERN routes, RBAC middleware (`server/middleware/auth.js`), 11 Mongoose models, role workflows, and initial code-quality/security findings.
+2. **Pre-Implementation Technical Specification:** [`05-Technical-Feasibility/Final-Technical-Specification.md`](05-Technical-Feasibility/Final-Technical-Specification.md) — Pre-implementation feasibility, schema/privacy review, status-rule analysis, and API/UI plan prepared before writing the feature code (preserved unchanged as historical pre-implementation evidence; it originally proposed a `{ sortAt, id, status, type }` cursor).
+3. **Final Implementation (`Student_Portal` on `feature/student-portal-improvements`):** The final implemented code diverges cleanly from the earlier specification where engineering improvements were needed—specifically, `server/services/timelineService.js` (`encodeCursor`) implements a bucketed `{ bucket, sortValue, uniqueKey }` Base64URL cursor and deterministic multi-bucket sort (`Overdue` → `Upcoming` → `Completed`/`Past`/`Cancelled`). See [`docs/TECHNICAL_ASSESSMENT.md`](https://github.com/pranavkolhe1415/Student_Portal/blob/feature/student-portal-improvements/docs/TECHNICAL_ASSESSMENT.md) and [`docs/CODE0_DEVELOPMENT_LOG.md`](https://github.com/pranavkolhe1415/Student_Portal/blob/feature/student-portal-improvements/docs/CODE0_DEVELOPMENT_LOG.md) for the complete comparison and independent verification log.
 
 ---
 
